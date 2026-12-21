@@ -1,27 +1,33 @@
 ```javascript
-// BrainQuest JavaScript
+// BrainQuest Quiz Function
 
 function checkAnswer() {
+
     const answers = document.getElementsByName("answer");
-    let selected = false;
+    let selectedAnswer = "";
 
     for (let answer of answers) {
         if (answer.checked) {
-            selected = true;
-
-            if (answer.parentElement.textContent.trim() === "HTML") {
-                document.getElementById("feedback").textContent =
-                    "Correct! Well done!";
-            } else {
-                document.getElementById("feedback").textContent =
-                    "Incorrect. Try again!";
-            }
+            selectedAnswer = answer.value;
+            break;
         }
     }
 
-    if (!selected) {
-        document.getElementById("feedback").textContent =
-            "Please select an answer.";
+    const feedback = document.getElementById("feedback");
+
+    if (selectedAnswer === "") {
+        feedback.textContent = "Please select an answer!";
+        feedback.style.color = "red";
+    }
+
+    else if (selectedAnswer === "HTML") {
+        feedback.textContent = "Correct! Excellent work!";
+        feedback.style.color = "green";
+    }
+
+    else {
+        feedback.textContent = "Incorrect! Please try again.";
+        feedback.style.color = "red";
     }
 }
 ```
