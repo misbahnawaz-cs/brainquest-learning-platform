@@ -1,33 +1,59 @@
-```html
-<div class="quiz-box">
-    <h3>🌐 Web Development</h3>
-    <p>Learn HTML, CSS and JavaScript.</p>
-    <a href="quiz.html?subject=web">
-        <button>Start Course Quiz</button>
-    </a>
-</div>
 
-<div class="quiz-box">
-    <h3>💻 Programming</h3>
-    <p>Improve your coding and problem-solving skills.</p>
-    <a href="quiz.html?subject=programming">
-        <button>Start Course Quiz</button>
-    </a>
-</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrainQuest | Courses</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
 
-<div class="quiz-box">
-    <h3>🤖 Artificial Intelligence</h3>
-    <p>Explore AI and machine learning.</p>
-    <a href="quiz.html?subject=ai">
-        <button>Start Course Quiz</button>
-    </a>
-</div>
+<header>
+    <h1>🧠 BrainQuest</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="result.html">Results</a>
+    </nav>
+</header>
 
-<div class="quiz-box">
-    <h3>📊 Data Science</h3>
-    <p>Learn about data and analysis.</p>
-    <a href="quiz.html?subject=data">
-        <button>Start Course Quiz</button>
-    </a>
-</div>
-```
+<main class="container">
+    <h2>Explore Our Courses</h2>
+    <p>Select a subject and test your knowledge.</p>
+
+    <div class="course-container">
+
+        <div class="course-card">
+            <h3>🌐 Web Development</h3>
+            <p>HTML, CSS and JavaScript basics.</p>
+            <a class="btn" href="quiz.html?subject=web">Start Quiz</a>
+        </div>
+
+        <div class="course-card">
+            <h3>💻 Programming</h3>
+            <p>Programming concepts and logic.</p>
+            <a class="btn" href="quiz.html?subject=programming">Start Quiz</a>
+        </div>
+
+        <div class="course-card">
+            <h3>🤖 Artificial Intelligence</h3>
+            <p>Explore AI and machine learning.</p>
+            <a class="btn" href="quiz.html?subject=ai">Start Quiz</a>
+        </div>
+
+        <div class="course-card">
+            <h3>📊 Data Science</h3>
+            <p>Learn about data and analysis.</p>
+            <a class="btn" href="quiz.html?subject=data">Start Quiz</a>
+        </div>
+
+    </div>
+</main>
+
+<footer>
+    <p>© 2026 BrainQuest</p>
+</footer>
+
+</body>
+</html>
