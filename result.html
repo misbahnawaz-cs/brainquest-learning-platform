@@ -1,4 +1,4 @@
-```html
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -21,33 +21,29 @@
 
 <main>
     <div class="quiz-box">
-        <h2>🎉 Quiz Completed!</h2>
+        <h2>Quiz Results 🎉</h2>
 
         <h3 id="subjectResult">Your Subject</h3>
 
         <p>Your Score:</p>
-        <h2 id="score">0 / 5</h2>
+        <h2 id="score">0 / 10</h2>
 
-        <p>Percentage:</p>
+        <p>Your Percentage:</p>
         <h2 id="percentage">0%</h2>
 
         <h3 id="message">Keep learning!</h3>
 
-        <a href="courses.html">
-            <button>Choose Another Course</button>
-        </a>
+        <button onclick="window.location.href='courses.html'">
+            Try Another Quiz
+        </button>
 
-        <a href="index.html">
-            <button>Home</button>
-        </a>
+        <button onclick="window.location.href='index.html'">
+            Back to Home
+        </button>
     </div>
 </main>
 
 <script src="js/script.js"></script>
-<script>
-    showResult();
-</script>
 
 </body>
 </html>
-```
