@@ -20,15 +20,21 @@
 </header>
 
 <main>
-    <h2>Your Quiz Results</h2>
-
     <div class="quiz-box">
-        <h3>Congratulations! 🎉</h3>
-        <p>Your quiz result will appear here.</p>
-        <h2>Keep Learning!</h2>
+        <h2>🎉 Quiz Completed!</h2>
 
-        <a href="quiz.html">
-            <button>Try Again</button>
+        <h3 id="subjectResult">Your Subject</h3>
+
+        <p>Your Score:</p>
+        <h2 id="score">0 / 5</h2>
+
+        <p>Percentage:</p>
+        <h2 id="percentage">0%</h2>
+
+        <h3 id="message">Keep learning!</h3>
+
+        <a href="courses.html">
+            <button>Choose Another Course</button>
         </a>
 
         <a href="index.html">
@@ -36,6 +42,11 @@
         </a>
     </div>
 </main>
+
+<script src="js/script.js"></script>
+<script>
+    showResult();
+</script>
 
 </body>
 </html>
