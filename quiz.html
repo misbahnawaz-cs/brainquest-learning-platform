@@ -7,53 +7,37 @@
     <title>BrainQuest | Quiz</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
-    <header>
-        <h1>BrainQuest</h1>
+<header>
+    <h1>BrainQuest 🧠</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="result.html">Results</a>
+    </nav>
+</header>
 
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="courses.html">Courses</a>
-            <a href="quiz.html">Quiz</a>
-            <a href="result.html">Results</a>
-        </nav>
-    </header>
+<main>
+    <div class="quiz-box">
+        <h2 id="quizTitle">BrainQuest Quiz</h2>
+        <p id="questionNumber"></p>
+        <h3 id="question"></h3>
 
-    <main>
-        <h2>Test Your Knowledge!</h2>
-        <p>Welcome to the BrainQuest Quiz.</p>
+        <div id="options"></div>
 
-        <div class="quiz-box">
+        <p id="feedback"></p>
 
-            <h3>Question 1</h3>
+        <button onclick="checkAnswer()">Submit Answer</button>
+        <button id="nextButton" onclick="nextQuestion">Next Question</button>
+    </div>
+</main>
 
-            <p>Which language is used to create web page structure?</p>
-
-            <label>
-                <input type="radio" name="answer" value="CSS">
-                CSS
-            </label>
-
-            <label>
-                <input type="radio" name="answer" value="HTML">
-                HTML
-            </label>
-
-            <label>
-                <input type="radio" name="answer" value="Python">
-                Python
-            </label>
-
-            <button onclick="checkAnswer()">Submit Answer</button>
-
-            <p id="feedback"></p>
-
-        </div>
-    </main>
-
-    <script src="js/script.js"></script>
+<script src="js/script.js"></script>
+<script>
+    startQuiz();
+</script>
 
 </body>
 </html>
