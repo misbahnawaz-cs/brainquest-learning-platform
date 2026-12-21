@@ -1,4 +1,4 @@
-```html
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,37 +8,30 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <header>
+        <h1>BrainQuest 🧠</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="result.html">Results</a>
+        </nav>
+    </header>
 
-<header>
-    <h1>BrainQuest 🧠</h1>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="courses.html">Courses</a>
-        <a href="quiz.html">Quiz</a>
-        <a href="result.html">Results</a>
-    </nav>
-</header>
+    <main>
+        <div class="quiz-box">
+            <h2 id="quizTitle">BrainQuest Quiz</h2>
+            <p id="questionNumber"></p>
+            <h3 id="question"></h3>
+            <div id="options"></div>
+            <p id="feedback"></p>
 
-<main>
-    <div class="quiz-box">
-        <h2 id="quizTitle">BrainQuest Quiz</h2>
-        <p id="questionNumber"></p>
-        <h3 id="question"></h3>
+            <button id="submitButton" type="button" onclick="checkAnswer()">Submit Answer</button>
 
-        <div id="options"></div>
+            <button id="nextButton" type="button" onclick="nextQuestion()" disabled>Next Question</button>
+        </div>
+    </main>
 
-        <p id="feedback"></p>
-
-        <button onclick="checkAnswer()">Submit Answer</button>
-        <button id="nextButton" onclick="nextQuestion()">Next Question</button>
-    </div>
-</main>
-
-<script src="js/script.js"></script>
-<script>
-    startQuiz();
-</script>
-
+    <script src="js/script.js"></script>
 </body>
 </html>
-```
