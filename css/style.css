@@ -156,3 +156,56 @@ footer {
     padding: 20px;
     margin-top: 40px;
 }
+
+/* BrainQuest Courses Design */
+
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.course-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+    text-align: center;
+}
+
+.course-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(111, 66, 193, 0.2);
+}
+
+.btn {
+    display: inline-block;
+    background: #6f42c1;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #512da8;
+    color: white;
+}
+
+nav a.active {
+    color: #6f42c1;
+    font-weight: bold;
+    border-bottom: 3px solid #6f42c1;
+}
+
+footer {
+    text-align: center;
+    background: #241b35;
+    color: white;
+    padding: 20px;
+    margin-top: 40px;
+}
