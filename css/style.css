@@ -102,3 +102,57 @@ a {
     }
 }
 ```
+
+/* BrainQuest Quiz Buttons */
+.quiz-btn {
+    display: inline-block;
+    background: #6f42c1;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.quiz-btn:hover {
+    background: #59339d;
+    color: white;
+}
+
+/* Courses Grid */
+.courses {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    margin: 30px 0;
+}
+
+/* Course Cards */
+.course-card {
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-4px);
+}
+
+/* Active Navigation */
+nav a.active {
+    color: #6f42c1;
+    border-bottom: 3px solid #6f42c1;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background: #241b35;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
